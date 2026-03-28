@@ -1,0 +1,7 @@
+name: "repaint"
+eta: 0.7
+resample_jumps: 10
+resample_freq: 1
+resample_threshold: 0.5
+sigma_y: 0.0
+is_conditional: True
